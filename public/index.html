@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ワイヤーフレーム生成ツール</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <h1>ワイヤーフレーム<br>生成ツール</h1>
+      <p class="description">Webページの要件を入力すると、ワイヤーフレームを自動生成します。APIキー不要。</p>
+
+      <label for="requirements">要件を入力</label>
+      <textarea
+        id="requirements"
+        placeholder="例：飲食店のランディングページ。ヘッダー、ヒーロー画像、メニューセクション（カード3枚）、予約フォーム、フッターが必要。"
+      ></textarea>
+
+      <button id="generate">生成する</button>
+
+      <div id="status"></div>
+
+      <div class="examples">
+        <p class="examples-title">サンプル要件</p>
+        <button class="example-btn" data-text="飲食店のランディングページ。ヘッダー、ヒーロー画像、メニューセクション（カード3枚）、予約フォーム、フッターが必要。">飲食店LP</button>
+        <button class="example-btn" data-text="SaaS企業のコーポレートサイト。ナビゲーション、ヒーローセクション、サービス紹介（3カラム）、料金プラン（3プラン）、お問い合わせフォーム、フッター。">SaaSサービス</button>
+        <button class="example-btn" data-text="ポートフォリオサイト。ヘッダー、自己紹介セクション、実績（カード4枚）、お問い合わせフォーム、フッター。">ポートフォリオ</button>
+        <button class="example-btn" data-text="ECサイトの商品一覧ページ。ヘッダー、ヒーロー、メニュー（カード6枚）、フッター。">ECサイト</button>
+      </div>
+    </aside>
+
+    <main class="preview">
+      <div id="canvas-wrapper">
+        <div id="canvas">
+          <div class="placeholder">
+            <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#ccc" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="2"/>
+              <path d="M3 9h18M9 21V9"/>
+            </svg>
+            <p>要件を入力して「生成する」を押してください</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
